@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "auto-mlg",
+  "version": "1.0.0",
+  "name": "auto mlg",
+  "description": "Automatically performs MLG bucket placement when falling.",
+  "authors": [
+    "Me!"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/auto-mlg/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "auto.mlg.client.AutoMlgClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
